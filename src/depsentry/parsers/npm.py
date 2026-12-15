@@ -8,7 +8,6 @@ from pathlib import Path
 
 from depsentry.models import Component, Ecosystem
 
-
 _EXACT_SEMVER = re.compile(
     r"^[=v]?(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?)$"
 )
