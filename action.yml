@@ -11,7 +11,7 @@ inputs:
     description: "Fail the step at/above this severity: none | low | medium | high | critical"
     default: high
   upload-sarif:
-    description: Upload results to GitHub code scanning (needs `security-events: write`).
+    description: "Upload results to GitHub code scanning (needs `security-events: write`)."
     default: "true"
   sbom:
     description: Optional path to write a CycloneDX SBOM to (e.g. sbom.cdx.json).
