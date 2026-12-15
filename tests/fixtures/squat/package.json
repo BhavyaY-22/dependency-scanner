@@ -1,0 +1,9 @@
+{
+  "name": "squat-fixture",
+  "dependencies": {
+    "lodash": "4.17.21",
+    "lodahs": "1.0.0",
+    "expres": "0.0.2",
+    "tiny-new-pkg": "1.0.0"
+  }
+}

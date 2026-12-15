@@ -1,0 +1,13 @@
+{
+  "id": "GHSA-x84v-xcm2-53pg",
+  "summary": "Insufficiently Protected Credentials in Requests",
+  "aliases": ["CVE-2018-18074", "PYSEC-2018-28"],
+  "published": "2018-10-29T19:06:46Z",
+  "severity": [{"type": "CVSS_V3", "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"}],
+  "affected": [{
+    "package": {"ecosystem": "PyPI", "name": "requests"},
+    "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"fixed": "2.20.0"}]}]
+  }],
+  "references": [{"type": "ADVISORY", "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-18074"}],
+  "database_specific": {"severity": "HIGH"}
+}

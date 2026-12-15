@@ -1,0 +1,13 @@
+# Deliberately vulnerable fixture for depsentry tests
+requests==2.19.0          # CVE-2018-18074, CVE-2023-32681
+PyYAML==5.3               # CVE-2020-14343 (critical)
+Flask>=2.0,<3.0           # ranged: flagged unpinned
+urllib3                   # no version at all
+numpy==1.26.4 ; python_version >= "3.9"
+django==4.2.11 \
+    --hash=sha256:abc123
+-r other-requirements.txt
+--index-url https://pypi.org/simple
+-e ./local-package
+mypkg @ https://example.com/mypkg-1.0.tar.gz
+Requests==2.19.0          # duplicate (different case) is deduped

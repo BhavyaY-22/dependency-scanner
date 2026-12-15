@@ -1,0 +1,8 @@
+# Supply-chain fixture: every line here should be reviewed by a human.
+requests==2.31.0           # popular, fine
+colourama==0.1.0           # typo of colorama, brand new, no repo
+beautifulsoup==3.2.2       # old real package, but confusable with beautifulsoup4
+reqeusts                   # does not exist on PyPI
+internal-billing-sdk==1.4.0  # private name, resolvable from public index -> dependency confusion
+typer-cli==0.0.13          # legit combo of typer: established, should NOT be flagged
+obscure-new-thing==0.0.1   # no typo match, but several metadata red flags
